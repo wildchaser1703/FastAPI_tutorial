@@ -1,0 +1,5 @@
+{"P001": {"name" : "Ananya Sharma", "city" : "New Delhi", "age" : 27, "gender" : "female"},
+"P002": {"name" : "Mohini Mittal", "city" : "New Delhi", "age" : 30, "gender" : "female"},
+"P003" : {"name" : "Neha Sinha", "city" : "Bombay", "age" : 25, "gender" : "female"},
+"P004" : {"name" : "Anshul Kapoor", "city" : "Bombay", "age" : 31, "gender" : "male"},
+"P005" : {"name" : "Aarav Shah", "city" : "Bombay", "age" : 34, "gender" : "male"}}
