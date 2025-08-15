@@ -1,5 +1,1 @@
-{"P001": {"name" : "Ananya Sharma", "city" : "New Delhi", "age" : 27, "gender" : "female"},
-"P002": {"name" : "Mohini Mittal", "city" : "New Delhi", "age" : 30, "gender" : "female"},
-"P003" : {"name" : "Neha Sinha", "city" : "Bombay", "age" : 25, "gender" : "female"},
-"P004" : {"name" : "Anshul Kapoor", "city" : "Bombay", "age" : 31, "gender" : "male"},
-"P005" : {"name" : "Aarav Shah", "city" : "Bombay", "age" : 34, "gender" : "male"}}
+{"P001": {"name": "Ananya Sharma", "city": "Ahmedabad", "age": 27, "gender": "female", "height": 1.75, "weight": 48.0, "bmi": 15.7, "verdict": "Underweight"}, "P003": {"name": "Neha Sinha", "city": "Bombay", "age": 25, "gender": "female", "height": 1.61, "weight": 78.6, "verdict": "Overweight"}, "P004": {"name": "Anshul Kapoor", "city": "Bombay", "age": 31, "gender": "male", "height": 1.91, "weight": 89.6, "verdict": "Normal"}, "P005": {"name": "Aarav Shah", "city": "Bombay", "age": 34, "gender": "male", "height": 1.74, "weight": 69.6, "verdict": "Normal"}}
